@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Mohamed Shaaban Gad 👋</h1>
+<h1 align="center">Hi, I'm Mohamed Shaaban 👋</h1>
 <p align="center">
   <b>AI Engineer</b> • ITI AI &amp; Machine Learning track<br/>
   Building production-ready ML systems — from data &amp; classical ML to Deep Learning, NLP, RAG, and MLOps.
